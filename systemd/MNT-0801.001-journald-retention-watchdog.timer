@@ -1,0 +1,10 @@
+[Unit]
+Description=Timer for MNT-0801.001-journald-retention-watchdog
+
+[Timer]
+OnCalendar=*-*-* 00/6:00:00
+RandomizedDelaySec=60
+Persistent=true
+
+[Install]
+WantedBy=timers.target

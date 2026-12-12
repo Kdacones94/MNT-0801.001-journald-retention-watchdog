@@ -1,0 +1,19 @@
+{
+  "id": "MNT-0801.001",
+  "name": "journald-retention-watchdog",
+  "submodule_dir": "submodules/MNT-0801.001-journald-retention-watchdog",
+  "repository": "https://github.com/Kdacones94/MNT-0801.001-journald-retention-watchdog.git",
+  "superproject": "https://github.com/Kdacones94/Debian-Systemd-Example-Services.git",
+  "category": "Logs & Telemetry",
+  "action": "Maintenance",
+  "subsystem": "08",
+  "task": "01",
+  "variant": "001",
+  "dependencies": [
+    "systemd",
+    "coreutils"
+  ],
+  "os": "Debian 13 (Trixie)",
+  "version": "1.0.0",
+  "safe_dry_run": true
+}
