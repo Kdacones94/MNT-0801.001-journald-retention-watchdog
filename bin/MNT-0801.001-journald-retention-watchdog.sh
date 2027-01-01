@@ -7,12 +7,13 @@
 # Description: Caps systemd-journald disk/runtime usage via drop-in and checks watched unit health.
 # Safe-DryRun: Yes (--dry-run supported)
 
-set -euo pipefail
+set -Eeuo pipefail
 IFS=$'\n\t'
 
 # --- Readonly Variables ---
 readonly SCRIPT_ID="MNT-0801.001"
 readonly ENV_FILE="/etc/default/MNT-0801.001-journald-retention-watchdog"
+# shellcheck disable=SC2034 # Metadata constant retained for package inventory
 readonly REQUIRED_PACKAGES=(systemd coreutils)
 
 # --- Global Variables ---
